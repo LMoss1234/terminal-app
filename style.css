@@ -1,0 +1,98 @@
+/* Import font terminal จาก Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* กรอบหลัก terminal */
+.terminal {
+  width: 700px;
+  background: #0a0a0a;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #222;
+}
+
+/* แถบ titlebar ด้านบน */
+.titlebar {
+  background: #1c1c1c;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+/* จุดกลม 3 อัน */
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.dot.red    { background: #ff5f57; }
+.dot.yellow { background: #febc2e; }
+.dot.green  { background: #28c840; }
+
+.title {
+  color: #555;
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+/* พื้นที่แสดงผล */
+.screen {
+  padding: 16px;
+  min-height: 300px;
+  max-height: 400px;
+  overflow-y: auto;  /* scroll ได้ */
+}
+
+/* แต่ละบรรทัดข้อความ */
+.line {
+  color: #00ff88;    /* สีเขียว terminal */
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.line.muted { color: #007a40; }   /* สีหมีกว่า */
+.line.error { color: #ff4444; }   /* สีแดง = error */
+.line.white { color: #ffffff; }   /* สีขาว = ผลลัพธ์ */
+.line.input { color: #888; }      /* สีเทา = input ที่พิมพ์ */
+
+/* แถวรับ input ด้านล่าง */
+.input-row {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-top: 1px solid #1a1a1a;
+  gap: 8px;
+}
+
+.prompt {
+  color: #00ff88;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #00ff88;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 14px;
+  flex: 1;
+  caret-color: #00ff88;
+}
